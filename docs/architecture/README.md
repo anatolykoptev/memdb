@@ -1,6 +1,6 @@
 # MemDB — архитектурные диаграммы
 
-LikeC4 source. Build → static SPA → `https://m.krolik.run/c4/MemDB/`.
+LikeC4 source. Build → static SPA → `https://m.koptev.me/c4/MemDB/`.
 
 Self-hosted long-term memory DB для AI agents. Pure Go + Rust embedder sidecar. PostgreSQL 17 + pgvector + Apache AGE + Qdrant + Redis.
 

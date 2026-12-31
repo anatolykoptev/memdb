@@ -13,7 +13,7 @@ metadata:
     likec4.dev/diagrams: /c4/MemDB/
     krolik.run/dozor: memdb-go,memdb-api,memdb-mcp,embed-server
   links:
-    - url: https://m.krolik.run/c4/MemDB/
+    - url: https://m.koptev.me/c4/MemDB/
       title: Architecture diagrams (LikeC4)
       icon: dashboard
     - url: https://api.memdb.ai/docs/
