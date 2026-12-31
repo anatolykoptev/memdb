@@ -67,7 +67,7 @@ cd memdb-go && go test ./internal/...
 
 ### Deploy: push to `main` → dozor auto-rebuilds
 
-**Do NOT run `docker compose build` manually.** Push commits to `main` on GitHub — the dozor webhook (`deploy.krolik.run/deploy/github`) rebuilds `memdb-go` and `memdb-mcp` automatically via `~/.dozor/deploy-repos.yaml`. Serial queue — no concurrent builds.
+**Do NOT run `docker compose build` manually.** Push commits to `main` on GitHub — the dozor webhook (`deploy.koptev.me/deploy/github`) rebuilds `memdb-go` and `memdb-mcp` automatically via `~/.dozor/deploy-repos.yaml`. Serial queue — no concurrent builds.
 
 ```bash
 git push origin main   # triggers dozor rebuild for both memdb-go + memdb-mcp
